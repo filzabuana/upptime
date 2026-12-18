@@ -4,5 +4,5 @@ Repository ini menggunakan [Upptime](https://upptime.js.org) dan GitHub Actions 
 
 Tampilan halaman status publik diakses melalui [resiskom.id](https://resiskom.id).
 
-<!--live status--> **🟥 Complete outage**
+<!--live status--> **🟧 Partial outage**
 <!--/live status-->
