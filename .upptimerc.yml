@@ -1,0 +1,33 @@
+# Konfigurasi Upptime untuk memantau layanan Resiskom
+# Dokumentasi lengkap: https://upptime.js.org/docs/configuration
+
+owner: filzabuana
+repo: upptime
+
+sites:
+  - name: Resiskom FMIPA Untan
+    url: https://resiskom.fmipa.untan.ac.id
+  - name: Lab Resiskom
+    url: https://lab.resiskom.id
+  - name: Layanan Resiskom
+    url: https://layanan.resiskom.id
+  - name: FAQ Resiskom
+    url: https://faq.resiskom.id
+  - name: SIMTA Untan
+    url: https://simta.untan.ac.id
+  - name: Jadwal Seminar Resiskom
+    url: https://jadwalseminar.resiskom.id
+  - name: App Resiskom (Testing)
+    url: https://app.resiskom.id
+
+# Pengaturan commit otomatis oleh bot Upptime
+commitMessages:
+  readmeContent: ":pencil: Update summary in README [skip ci]"
+  summaryJson: ":card_file_box: Update status summary [skip ci]"
+  statusChange: "$STATUS_EMOJI $SITE_NAME is $STATUS ($RESPONSE_CODE in $RESPONSE_TIME ms) [skip ci]"
+
+# Bahasa teks status
+i18n:
+  up: "Up"
+  down: "Down"
+  degraded: "Degraded"
