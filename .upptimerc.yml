@@ -20,12 +20,6 @@ sites:
   - name: App Resiskom (Testing)
     url: https://app.resiskom.id
 
-# Pengaturan commit otomatis oleh bot Upptime
-commitMessages:
-  readmeContent: ":pencil: Update summary in README [skip ci]"
-  summaryJson: ":card_file_box: Update status summary [skip ci]"
-  statusChange: "$STATUS_EMOJI $SITE_NAME is $STATUS ($RESPONSE_CODE in $RESPONSE_TIME ms) [skip ci]"
-
 # Bahasa teks status
 i18n:
   up: "Up"
