@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/resiskom.fmipa.untan.ac.id.ico",
     "slug": "resiskom-fmipa-untan",
     "status": "down",
-    "uptime": "99.86%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "99.86%",
+    "uptime": "99.65%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.65%",
+    "uptimeMonth": "99.65%",
+    "uptimeYear": "99.65%",
     "time": 3721,
     "timeDay": 3721,
     "timeWeek": 3721,
     "timeMonth": 3721,
     "timeYear": 3721,
     "dailyMinutesDown": {
-      "2026-12-19": 1
+      "2026-12-19": 3
     }
   },
   {
@@ -25,18 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/lab.resiskom.id.ico",
     "slug": "lab-resiskom",
     "status": "down",
-    "uptime": "99.88%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.88%",
-    "uptimeYear": "99.88%",
+    "uptime": "99.68%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.68%",
+    "uptimeMonth": "99.68%",
+    "uptimeYear": "99.68%",
     "time": 809,
     "timeDay": 809,
     "timeWeek": 809,
     "timeMonth": 809,
     "timeYear": 809,
     "dailyMinutesDown": {
-      "2026-12-19": 1
+      "2026-12-19": 3
     }
   },
   {
@@ -45,18 +45,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/layanan.resiskom.id.ico",
     "slug": "layanan-resiskom",
     "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.91%",
+    "uptime": "99.70%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.70%",
+    "uptimeMonth": "99.70%",
+    "uptimeYear": "99.70%",
     "time": 771,
     "timeDay": 771,
     "timeWeek": 771,
     "timeMonth": 771,
     "timeYear": 771,
     "dailyMinutesDown": {
-      "2026-12-19": 1
+      "2026-12-19": 3
     }
   },
   {
@@ -65,18 +65,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/faq.resiskom.id.ico",
     "slug": "faq-resiskom",
     "status": "down",
-    "uptime": "99.93%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.93%",
+    "uptime": "99.72%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.72%",
+    "uptimeMonth": "99.72%",
+    "uptimeYear": "99.72%",
     "time": 626,
     "timeDay": 626,
     "timeWeek": 626,
     "timeMonth": 626,
     "timeYear": 626,
     "dailyMinutesDown": {
-      "2026-12-19": 1
+      "2026-12-19": 3
     }
   },
   {
@@ -103,18 +103,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/jadwalseminar.resiskom.id.ico",
     "slug": "jadwal-seminar-resiskom",
     "status": "down",
-    "uptime": "99.95%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.95%",
-    "uptimeYear": "99.95%",
+    "uptime": "99.74%",
+    "uptimeDay": "99.74%",
+    "uptimeWeek": "99.74%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "99.74%",
     "time": 632,
     "timeDay": 632,
     "timeWeek": 632,
     "timeMonth": 632,
     "timeYear": 632,
     "dailyMinutesDown": {
-      "2026-12-19": 0
+      "2026-12-19": 3
     }
   },
   {
@@ -134,7 +134,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 655,
+      "2026-12-19": 657,
       "2026-12-18": 362
     }
   }
