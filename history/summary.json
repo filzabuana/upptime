@@ -4,19 +4,19 @@
     "url": "https://resiskom.fmipa.untan.ac.id",
     "icon": "https://icons.duckduckgo.com/ip3/resiskom.fmipa.untan.ac.id.ico",
     "slug": "resiskom-fmipa-untan",
-    "status": "down",
-    "uptime": "99.65%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.65%",
-    "uptimeMonth": "99.65%",
-    "uptimeYear": "99.65%",
-    "time": 3721,
-    "timeDay": 3721,
-    "timeWeek": 3721,
-    "timeMonth": 3721,
-    "timeYear": 3721,
+    "status": "up",
+    "uptime": "94.97%",
+    "uptimeDay": "94.97%",
+    "uptimeWeek": "94.97%",
+    "uptimeMonth": "94.97%",
+    "uptimeYear": "94.97%",
+    "time": 3475,
+    "timeDay": 3475,
+    "timeWeek": 3475,
+    "timeMonth": 3475,
+    "timeYear": 3475,
     "dailyMinutesDown": {
-      "2026-12-19": 3
+      "2026-12-19": 53
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://lab.resiskom.id",
     "icon": "https://icons.duckduckgo.com/ip3/lab.resiskom.id.ico",
     "slug": "lab-resiskom",
-    "status": "down",
-    "uptime": "99.68%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.68%",
-    "uptimeMonth": "99.68%",
-    "uptimeYear": "99.68%",
-    "time": 809,
-    "timeDay": 809,
-    "timeWeek": 809,
-    "timeMonth": 809,
-    "timeYear": 809,
+    "status": "up",
+    "uptime": "94.99%",
+    "uptimeDay": "94.99%",
+    "uptimeWeek": "94.99%",
+    "uptimeMonth": "94.99%",
+    "uptimeYear": "94.99%",
+    "time": 707,
+    "timeDay": 707,
+    "timeWeek": 707,
+    "timeMonth": 707,
+    "timeYear": 707,
     "dailyMinutesDown": {
-      "2026-12-19": 3
+      "2026-12-19": 53
     }
   },
   {
@@ -44,19 +44,19 @@
     "url": "https://layanan.resiskom.id",
     "icon": "https://icons.duckduckgo.com/ip3/layanan.resiskom.id.ico",
     "slug": "layanan-resiskom",
-    "status": "down",
-    "uptime": "99.70%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "99.70%",
-    "uptimeMonth": "99.70%",
-    "uptimeYear": "99.70%",
-    "time": 771,
-    "timeDay": 771,
-    "timeWeek": 771,
-    "timeMonth": 771,
-    "timeYear": 771,
+    "status": "up",
+    "uptime": "95.00%",
+    "uptimeDay": "95.00%",
+    "uptimeWeek": "95.00%",
+    "uptimeMonth": "95.00%",
+    "uptimeYear": "95.00%",
+    "time": 1023,
+    "timeDay": 1023,
+    "timeWeek": 1023,
+    "timeMonth": 1023,
+    "timeYear": 1023,
     "dailyMinutesDown": {
-      "2026-12-19": 3
+      "2026-12-19": 52
     }
   },
   {
@@ -64,19 +64,19 @@
     "url": "https://faq.resiskom.id",
     "icon": "https://icons.duckduckgo.com/ip3/faq.resiskom.id.ico",
     "slug": "faq-resiskom",
-    "status": "down",
-    "uptime": "99.72%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "99.72%",
-    "uptimeMonth": "99.72%",
-    "uptimeYear": "99.72%",
-    "time": 626,
-    "timeDay": 626,
-    "timeWeek": 626,
-    "timeMonth": 626,
-    "timeYear": 626,
+    "status": "up",
+    "uptime": "95.02%",
+    "uptimeDay": "95.02%",
+    "uptimeWeek": "95.02%",
+    "uptimeMonth": "95.02%",
+    "uptimeYear": "95.02%",
+    "time": 553,
+    "timeDay": 553,
+    "timeWeek": 553,
+    "timeMonth": 553,
+    "timeYear": 553,
     "dailyMinutesDown": {
-      "2026-12-19": 3
+      "2026-12-19": 52
     }
   },
   {
@@ -90,11 +90,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1577,
-    "timeDay": 1577,
-    "timeWeek": 1577,
-    "timeMonth": 1577,
-    "timeYear": 1577,
+    "time": 1569,
+    "timeDay": 1569,
+    "timeWeek": 1569,
+    "timeMonth": 1569,
+    "timeYear": 1569,
     "dailyMinutesDown": {}
   },
   {
@@ -102,19 +102,19 @@
     "url": "https://jadwalseminar.resiskom.id",
     "icon": "https://icons.duckduckgo.com/ip3/jadwalseminar.resiskom.id.ico",
     "slug": "jadwal-seminar-resiskom",
-    "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "99.74%",
-    "uptimeMonth": "99.74%",
-    "uptimeYear": "99.74%",
-    "time": 632,
-    "timeDay": 632,
-    "timeWeek": 632,
-    "timeMonth": 632,
-    "timeYear": 632,
+    "status": "up",
+    "uptime": "95.03%",
+    "uptimeDay": "95.03%",
+    "uptimeWeek": "95.03%",
+    "uptimeMonth": "95.03%",
+    "uptimeYear": "95.03%",
+    "time": 804,
+    "timeDay": 804,
+    "timeWeek": 804,
+    "timeMonth": 804,
+    "timeYear": 804,
     "dailyMinutesDown": {
-      "2026-12-19": 3
+      "2026-12-19": 52
     }
   },
   {
@@ -134,7 +134,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 657,
+      "2026-12-19": 707,
       "2026-12-18": 362
     }
   }
