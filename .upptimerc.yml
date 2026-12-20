@@ -17,8 +17,6 @@ sites:
     url: https://simta.untan.ac.id
   - name: Jadwal Seminar Resiskom
     url: https://jadwalseminar.resiskom.id
-  - name: App Resiskom (Testing)
-    url: https://app.resiskom.id
 
 # Bahasa teks status
 i18n:
