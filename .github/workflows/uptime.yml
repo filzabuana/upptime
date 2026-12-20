@@ -22,6 +22,9 @@ jobs:
           command: "update"
         env:
           GH_PAT: ${{ secrets.GH_PAT || github.token }}
+          NOTIFICATION_TELEGRAM: ${{ secrets.NOTIFICATION_TELEGRAM }}
+          NOTIFICATION_TELEGRAM_BOT_KEY: ${{ secrets.NOTIFICATION_TELEGRAM_BOT_KEY }}
+          NOTIFICATION_TELEGRAM_CHAT_ID: ${{ secrets.NOTIFICATION_TELEGRAM_CHAT_ID }}
       - name: Record last updated timestamp
         run: |
           mkdir -p history
